@@ -16,3 +16,5 @@ def main():
             print(word)
 
 main()
+
+#71A
